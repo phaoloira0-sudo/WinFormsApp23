@@ -79,7 +79,7 @@ namespace WinFormsApp23
         }
 
         private void TimeOutRecords_Click(object sender, EventArgs e)
-        {
+        {//ASSING TIME OUT RECORDS TO DATAGRIDVIEW
             label1.Text = "Time Out Records";
 
             dataGridView1.Columns.Clear();
